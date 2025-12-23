@@ -1,0 +1,21 @@
+Organises code to classes and objects: structured, modular, reusbale, scalable
+Class is a blueprint that defines attributes(structure) and behaviours(capabilities) of an real instance(object)
+
+
+Constructor initialises the attributes of an object during its creation
+Constructor have no return type, not even void (but constructor can use 'return' keyword), can be overloaded
+Default Constructor is provided by Java itself, sets default value to attributes(0, 0.0, "", false, null)
+Copy Constructor copies the data of one object's attributes to other(deep copy)
+Q) can a constructor be private?
+A) No other class can create objects of this class (restricts the object creation)=> [ used in singleton pattern ]
+Constructor call other constructor in same class => this()
+Constructor call other constructor in parent class => super()
+Q) can a constructor be final, static, abstract?
+A) final methods means that those methods can be overridden by any subclass. Since a constructor can't be inherited, there is no sense of final keyword use hence cant be final.
+Since each constructor belong to each object and not class hence can't be static
+Also can't be abstract as it should be concrete to fully initialise the instance
+Q) If object of subclass is created whats order of invocation?
+A) Parents constructor is called first, then child
+
+
+
